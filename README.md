@@ -6,13 +6,13 @@
 
 # cloudflared: ReadyStack build kit
 
-The offline build kit for the Docker image `readystack/cloudflared:2026.11.2-CE-ubuntu24.04-r1`. It holds what the image is built from (upstream source, base images, toolchain, pinned dependencies) and the documents, so the image can be rebuilt with no network access (`docker build --network=none`).
+The offline build kit for the Docker image `readystack/cloudflared:2026.11.2-CE-ubuntu24.04-r2`. It holds what the image is built from (upstream source, base images, toolchain, pinned dependencies) and the documents, so the image can be rebuilt with no network access (`docker build --network=none`).
 
-- Release: [2026.11.2-CE-ubuntu24.04-r1](https://github.com/readystack-dev/cloudflared/releases/tag/2026.11.2-CE-ubuntu24.04-r1)
-- Image: [`docker.io/readystack/cloudflared:2026.11.2-CE-ubuntu24.04-r1`](https://hub.docker.com/r/readystack/cloudflared/tags), manifest digest `sha256:26e585bb55a1aa5108088bdf9c0e6af5ea6cf5c6f67cb19a253aa3d510c4d253`
+- Release: [2026.11.2-CE-ubuntu24.04-r2](https://github.com/readystack-dev/cloudflared/releases/tag/2026.11.2-CE-ubuntu24.04-r2)
+- Image: [`docker.io/readystack/cloudflared:2026.11.2-CE-ubuntu24.04-r2`](https://hub.docker.com/r/readystack/cloudflared/tags), manifest digest `sha256:088e7e7a78ae909fbdda688706eb09b9127ce9ac560fe65203b54c253b0886f4`
 - Product page: https://readystack.dev/products/cloudflared
 - Source and build recipe: https://readystack.dev/products/cloudflared/recipe
-- Build trail: https://readystack.dev/products/cloudflared/trail/2026.11.2-CE-ubuntu24.04-r1
+- Build trail: https://readystack.dev/products/cloudflared/trail/2026.11.2-CE-ubuntu24.04-r2
 - Defects: this repository's Issues (defects recorded from 25 November 2026 on) and https://readystack.dev/defects.html?product=cloudflared
 
 ## The image
@@ -31,12 +31,12 @@ From the upstream project's own description: https://github.com/cloudflare/cloud
 
 ## This release
 
-- Docker Scout policy grade at release: **A** (94%), graded 2026-11-24 with `docker scout policy` (CLI 1.26.0, docker-default configuration).
+- Docker Scout policy grade at release: **A** (94%), graded 2026-12-02 with `docker scout policy` (CLI 1.26.0, docker-default configuration).
   - Docker Scout counts 7 packages with copyleft licences (GPL, LGPL, MPL), all of them operating-system packages (it counts only packages whose licence it can read; the SBOM lists every component).
 - Signed with ReadyStack's release key (fingerprint `04daa92344a52dbc`): https://readystack.dev/keys/cosign.pub.
 - Runs as a non-root user (`cloudflared`).
 - Attestations on the image: an SPDX SBOM and SLSA provenance v1.
-- Rebuilt from this kit with network egress blocked on 2026-11-24; the rebuilt image digest is the published one.
+- Rebuilt from this kit with network egress blocked on 2026-12-02; the rebuilt image digest is the published one.
 - Base: Ubuntu 24.04.
 
 The current grade, measured again every day, is on https://readystack.dev/products/cloudflared.
@@ -45,7 +45,7 @@ cloudflared is distributed under its upstream licence (Apache-2.0); the kit cont
 
 ## Download
 
-From the [2026.11.2-CE-ubuntu24.04-r1 release](https://github.com/readystack-dev/cloudflared/releases/tag/2026.11.2-CE-ubuntu24.04-r1): `ReadyStack-cloudflared-2026.11.2-CE-ubuntu24.04-r1.tar.gz` (438.1 MB), SHA-256 `e9e766a60799f070eb5f4253b4405ada4b027cbd50624288b39ef3a209f61736`.
+From the [2026.11.2-CE-ubuntu24.04-r2 release](https://github.com/readystack-dev/cloudflared/releases/tag/2026.11.2-CE-ubuntu24.04-r2): `ReadyStack-cloudflared-2026.11.2-CE-ubuntu24.04-r2.tar.gz` (438.1 MB), SHA-256 `dc3dc72a19640a50670db8dfbf6cf90f178301a7f35a09330f71d4fca65b8e68`.
 
 ```sh
 sha256sum --check --ignore-missing SHA256SUMS
@@ -57,18 +57,18 @@ The rebuild statement is signed with the ReadyStack release key. Check the signa
 
 ```sh
 cosign verify-blob --key https://readystack.dev/keys/cosign.pub \
-  --bundle ReadyStack-cloudflared-2026.11.2-CE-ubuntu24.04-r1.rebuild.json.sigstore ReadyStack-cloudflared-2026.11.2-CE-ubuntu24.04-r1.rebuild.json
+  --bundle ReadyStack-cloudflared-2026.11.2-CE-ubuntu24.04-r2.rebuild.json.sigstore ReadyStack-cloudflared-2026.11.2-CE-ubuntu24.04-r2.rebuild.json
 ```
 
 Unpack with `-p` so file modes are kept, then follow the kit's own README.md and docs/REBUILD.md:
 
 ```sh
-tar -xpzf ReadyStack-cloudflared-2026.11.2-CE-ubuntu24.04-r1.tar.gz
-cd 2026.11.2-CE-ubuntu24.04-r1
+tar -xpzf ReadyStack-cloudflared-2026.11.2-CE-ubuntu24.04-r2.tar.gz
+cd 2026.11.2-CE-ubuntu24.04-r2
 less README.md docs/REBUILD.md
 ```
 
-The build trail (`ReadyStack-cloudflared-2026.11.2-CE-ubuntu24.04-r1.trail.json`, signed the same way, and its Markdown copy) records how this release was built and checked.
+The build trail (`ReadyStack-cloudflared-2026.11.2-CE-ubuntu24.04-r2.trail.json`, signed the same way, and its Markdown copy) records how this release was built and checked.
 
 ## This repository
 
