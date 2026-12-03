@@ -21,16 +21,16 @@
     "context": ".",
     "dockerfile": "Dockerfile.offline.pinned",
     "mtime_policy": "clamp",
-    "source_date_epoch": 1796190609,
-    "tree_hash": "sha256:d05d0e579f6458cf0c3dc8fdcb7114e15bcb538728614f5ede1d33f742d334dd"
+    "source_date_epoch": 1796311379,
+    "tree_hash": "sha256:1d626b18d5fb568bcc2e7b5b7ac080030b2523db393c0f13a36c07a332d089b1"
   },
   "probe": {
     "skip": "cloudflared connects out to Cloudflare's network: it starts only with your tunnel token (TUNNEL_TOKEN) and Internet access to Cloudflare, so the offline check cannot boot it; run it with your token as the admin handbook describes"
   },
   "schema": "readystack-rebuild-bundle/v0.1",
   "subject": {
-    "config_digest": "sha256:30da84fdeea07883a53484a18b7a0ce5858e68fc1f338a79fe615e2483401d41",
-    "image_manifest_digest": "sha256:088e7e7a78ae909fbdda688706eb09b9127ce9ac560fe65203b54c253b0886f4",
-    "name": "docker.io/readystack/cloudflared:2026.11.2-CE-ubuntu24.04-r2"
+    "config_digest": "sha256:bbdb846b5af6582d72b27af88aadb446c081c0d462f4da8a7ea3cd3aa2f71e69",
+    "image_manifest_digest": "sha256:3e79f489ee874cd67f1223c89954e6d70775ffec0eb1ebb4e8b8efb2d8e46a83",
+    "name": "docker.io/readystack/cloudflared:2026.12.0-CE-ubuntu24.04-r1"
   }
 }

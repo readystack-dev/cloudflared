@@ -1,6 +1,6 @@
-image_manifest_digest=sha256:088e7e7a78ae909fbdda688706eb09b9127ce9ac560fe65203b54c253b0886f4
-config_digest=sha256:30da84fdeea07883a53484a18b7a0ce5858e68fc1f338a79fe615e2483401d41
-tag=readystack/cloudflared:2026.11.2-CE-ubuntu24.04-r2
+image_manifest_digest=sha256:3e79f489ee874cd67f1223c89954e6d70775ffec0eb1ebb4e8b8efb2d8e46a83
+config_digest=sha256:bbdb846b5af6582d72b27af88aadb446c081c0d462f4da8a7ea3cd3aa2f71e69
+tag=readystack/cloudflared:2026.12.0-CE-ubuntu24.04-r1
 probe_port=20241
 probe_path=/ready
 probe_timeout=180
