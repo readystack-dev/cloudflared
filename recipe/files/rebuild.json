@@ -1,14 +1,14 @@
 {
   "bases": [
     {
-      "digest": "sha256:fb7cceb528b47141eccd9b60bf3cbd27d5ef5f8cf5b7d338bec866da495b50dc",
-      "layout": "bases/golang_1.27.4-bookworm_4fa7c968ba93.oci",
-      "ref": "golang:1.27.4-bookworm@sha256:4fa7c968ba93f1635670522dbb01a2c78150443e1385746924566079f36570ea"
+      "digest": "sha256:98a349c745bacbe5a9d82c4bdf1547eae9ce476a7e40a950b9b3fde86dc958f4",
+      "layout": "bases/golang_1.27.5-bookworm_d4287285014a.oci",
+      "ref": "golang:1.27.5-bookworm@sha256:d4287285014a0f2664e06158c254c19ac707abbdc2120e66cf6a5b6b6d29ed8f"
     },
     {
-      "digest": "sha256:b7521181b30c566b297c6b60a0a59124213353c05552c67c76285ffef2866486",
-      "layout": "bases/ubuntu_24.04_261d8cb462e9.oci",
-      "ref": "ubuntu:24.04@sha256:261d8cb462e9e7dba34577fd5e443220b1d9cc650157958bbab4523a5c5124e2"
+      "digest": "sha256:2cdbdced2e493da98397988c0b9d4da21e8d4e4294a9bda51ee17d2df95e246a",
+      "layout": "bases/ubuntu_24.04_71ce974fca84.oci",
+      "ref": "ubuntu:24.04@sha256:71ce974fca8456629225ce15108a7d8907a5a24da3afc1d45936d043dbf0d8eb"
     }
   ],
   "engine": {
@@ -21,16 +21,16 @@
     "context": ".",
     "dockerfile": "Dockerfile.offline.pinned",
     "mtime_policy": "clamp",
-    "source_date_epoch": 1796311379,
-    "tree_hash": "sha256:1d626b18d5fb568bcc2e7b5b7ac080030b2523db393c0f13a36c07a332d089b1"
+    "source_date_epoch": 1798252300,
+    "tree_hash": "sha256:5d6b4a2cd97a84c03ce4bcc8c412cb6a1de101c423b6665ebbb0fb0c99eff829"
   },
   "probe": {
     "skip": "cloudflared connects out to Cloudflare's network: it starts only with your tunnel token (TUNNEL_TOKEN) and Internet access to Cloudflare, so the offline check cannot boot it; run it with your token as the admin handbook describes"
   },
   "schema": "readystack-rebuild-bundle/v0.1",
   "subject": {
-    "config_digest": "sha256:bbdb846b5af6582d72b27af88aadb446c081c0d462f4da8a7ea3cd3aa2f71e69",
-    "image_manifest_digest": "sha256:3e79f489ee874cd67f1223c89954e6d70775ffec0eb1ebb4e8b8efb2d8e46a83",
-    "name": "docker.io/readystack/cloudflared:2026.12.0-CE-ubuntu24.04-r1"
+    "config_digest": "sha256:d3d5a26c4f3b399d7eb39970a2fc181ba53f032df9a5a4e763a8cfce1ebd7fe8",
+    "image_manifest_digest": "sha256:4de83e1e9e58f542d3fd4692c22cff66a6d6f94b0e772d1427279e2a83a51c1b",
+    "name": "docker.io/readystack/cloudflared:2026.12.2-CE-ubuntu24.04-r1"
   }
 }

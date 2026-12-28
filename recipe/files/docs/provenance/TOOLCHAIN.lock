@@ -1,9 +1,9 @@
 {
   "apt_refresh": [
     {
-      "min_version": "2.39-0ubuntu8.12",
+      "min_version": "2.39-0ubuntu8.13",
       "package": "libc6",
-      "reason": "UBUNTU-CVE-2026-84243: libc6 2.39-0ubuntu8.9 -> 2.39-0ubuntu8.12"
+      "reason": "UBUNTU-CVE-2026-136270: libc6 2.39-0ubuntu8.12 -> 2.39-0ubuntu8.13"
     }
   ],
   "binaries_from_component_images": [],
@@ -23,7 +23,7 @@
     }
   ],
   "build_method": "source-rebuild-go",
-  "chain_id": 1419,
+  "chain_id": 1535,
   "dep_bumps": [
     {
       "module": "github.com/klauspost/compress",
@@ -44,17 +44,17 @@
   "expected_residuals": [],
   "images": [
     {
-      "digest": "sha256:4fa7c968ba93f1635670522dbb01a2c78150443e1385746924566079f36570ea",
-      "ref": "golang:1.27.4-bookworm",
+      "digest": "sha256:d4287285014a0f2664e06158c254c19ac707abbdc2120e66cf6a5b6b6d29ed8f",
+      "ref": "golang:1.27.5-bookworm",
       "role": "builder"
     },
     {
-      "digest": "sha256:4fa7c968ba93f1635670522dbb01a2c78150443e1385746924566079f36570ea",
-      "ref": "golang:1.27.4-bookworm",
+      "digest": "sha256:d4287285014a0f2664e06158c254c19ac707abbdc2120e66cf6a5b6b6d29ed8f",
+      "ref": "golang:1.27.5-bookworm",
       "role": "offline_builder"
     },
     {
-      "digest": "sha256:261d8cb462e9e7dba34577fd5e443220b1d9cc650157958bbab4523a5c5124e2",
+      "digest": "sha256:71ce974fca8456629225ce15108a7d8907a5a24da3afc1d45936d043dbf0d8eb",
       "ref": "ubuntu:24.04",
       "role": "base"
     }
@@ -72,16 +72,16 @@
       "CGO_ENABLED": "0",
       "GOTOOLCHAIN": "local"
     },
-    "builder_image": "golang:1.27.4-bookworm",
-    "commit": "735442ba3f83806cb7e9c350d94b1b3904de1638",
-    "commit_epoch": 1796308349,
+    "builder_image": "golang:1.27.5-bookworm",
+    "commit": "73fc76dfd2d2af8e9714d0b31fbb81b95e4f40df",
+    "commit_epoch": 1797513326,
     "go_module_root": "github.com/cloudflare/cloudflared",
     "go_version_required": "1.27.3",
-    "ref": "2026.12.0",
+    "ref": "2026.12.2",
     "repo": "https://github.com/cloudflare/cloudflared",
-    "source_date_epoch": 1796311379,
+    "source_date_epoch": 1798252300,
     "source_date_epoch_basis": "release-cut",
-    "source_date_epoch_provenance": "the time release 2026.12.0-CE-ubuntu24.04-r1 was cut (2026-12-03T15:22:59Z), by scripts/retarget.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit 735442ba3f83, dated 2026-12-03T14:32:29Z (source.commit_epoch)."
+    "source_date_epoch_provenance": "the time release 2026.12.2-CE-ubuntu24.04-r1 was cut (2026-12-26T02:31:40Z), by scripts/retarget.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit 73fc76dfd2d2, dated 2026-12-17T13:15:26Z (source.commit_epoch)."
   },
-  "version": "2026.12.0"
+  "version": "2026.12.2"
 }

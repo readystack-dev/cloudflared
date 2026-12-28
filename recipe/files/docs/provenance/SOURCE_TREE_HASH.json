@@ -2,8 +2,8 @@
   "schema": "kitforge.source_tree_hash.v1",
   "slug": "cloudflared",
   "repo": "https://github.com/cloudflare/cloudflared",
-  "ref": "2026.12.0",
-  "commit": "735442ba3f83806cb7e9c350d94b1b3904de1638",
-  "tree_listing_sha256": "030696982e368080b4b68bcefec56e6c018660bce707b098536478a3ad0fec99",
-  "file_count": 495
+  "ref": "2026.12.2",
+  "commit": "73fc76dfd2d2af8e9714d0b31fbb81b95e4f40df",
+  "tree_listing_sha256": "30e16dc207b376807bf69ccaa7f8f425fab9ab99d8d797ffb99f539c02049644",
+  "file_count": 508
 }
